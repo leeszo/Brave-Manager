@@ -1,0 +1,129 @@
+! ====================
+! Mis filtros personales - 28 Octubre2026
+! ====================
+
+! ====================
+! SXYPRN
+! ====================
+sxyprn.com##div.block_header:nth-of-type(6)
+sxyprn.com##div.cbd:nth-of-type(3)
+sxyprn.com##.comments_area
+sxyprn.com##.tbd > div
+#sxyprn.com##div.post_el_small:has-text(/\b#(trans|Trans|Hijab|indian|Shemale|ts|transgender|ftm|mtf|ladyboy|sissy|crossdress|crossdresser|femboy)\b/i)
+sxyprn.com##div.post_el_small:has-text(/\b#(trans|transgender|ftm|mtf|hijab|trannylover|ladyboy|sissy|crossdress|crossdresser|femboy|lorel|zilabuck|blackmagicmodel|shemale|ts|Natalie mars|shemale|tranny|sissy|gay)\b/i)
+
+sxyprn.com##div.post_el_small:has-text(/pierced queen of spade|The Official Egypt|Hijab|Indian|TrannyLover|Trans|lorel|Izzy wilde|zilabuck|Pregnant|Arab|Femboy|Bambifyme|Blackmagicmodel|Natalie mars|shemale|tranny|sissy|gay|Cuckold/i)
+
+sxyprn.com##[href*="https\:\/\/s\.zline0\.com\/v1\/d\.php"] > .transition
+sxyprn.com##.sharing_toolbox
+
+sxyprn.com##[href*="http\:\/\/theporndude\.com\/"]
+sxyprn.com##[src*="AAABAAEAEBAAAAAAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAQAQAAAAAAAAAAAAAAAAAAAAAAAD\/\/\/8B\/\/\/\/Af\/\/\/wEiVqIHI1imYS9jtbs4asDrNGW9\/zRlvf8vZLzrH1auuS5gq2HK2OwH\/\/\/\/Af\/\/\/wH\/\/\/8B\/\/\/\/Af\/\/\/wEBLnMxFUSMyTNYmv9EY6H\/YYzI\/4a\/\+\/\+Fvvr\/X4nF\/0Vkof80WZr\/GkiOxwo7hS\/\/\/\/8B\/\/\/\/AbS0"]
+
+! ====================
+! MITAKU (CHPadblock)
+! ====================
+
+mitaku.net##div:has-text(/Ads Blocker Detected|Please disable your ad blocker|powered by CHPadblock/i)
+mitaku.net##div[id^="chp-"]
+mitaku.net##div[class*="chp"]
+mitaku.net##body > div[style*="fixed"][style*="z-index"]
+mitaku.net##div[style*="overlay"]
+mitaku.net##*:has-text(/CHPadblock/i)
+mitaku.net##.chp-popup, .chp-modal, [id*="chpadblock"]
+
+
+
+! ====================
+! pron
+! ====================
+www.eporner.com##[src*="/img/avatars/272780_200x200.jpg"]
+www.eporner.com##.ad300px-inner, .ad300px
+www.eporner.com###pbwuvpad
+www.eporner.com###vidcontent > div:nth-of-type(3)
+
+simpcity.cr###js-XFUniqueId54 > .avatar-u4370586-m
+
+gghh.uk, www.4khd.com##.popup-iframe
+
+pornone.com##.grid-full-col.w-full
+hornysimp.com##.elementor-section.elementor-top-section.elementor-element.elementor-element-d31c47d
+
+www.4khd.com##.popup-iframe
+
+www.blacked.com,www.blackedraw.com,www.vixen.com,www.tushy.com,www.deeper.com,www.slayed.com,www.milfy.com,www.tushyraw.com###age-verification-modal
+www.blacked.com,www.blackedraw.com,www.vixen.com,www.tushy.com,www.deeper.com,www.slayed.com,www.milfy.com,www.tushyraw.com##.sc-c1c02655-0.kuJmBI
+www.deeper.com##.sc-c1c02655-0.imKiRP
+
+www.pornpics.com##[src*="/api/banner/get/blacksonblondes"]
+www.pornpics.com##.thumbwook.r2-frame.r2-frame-static.r2-frame-on.stamp-bn-1
+
+pmvhaven.com##.bg-\[\#1A1A1A\].rounded-lg.p-4.space-y-4
+pmvhaven.com##div.my-6:nth-of-type(2) > .inline-scroll-banner.ad-link
+pmvhaven.com##.undress-ai-animated-btn.ad-link.px-3.py-2.rounded-lg.transition-all.duration-200
+pmvhaven.com##a.native-ad-card.ad-link
+
+vidara.so##.ad-download-box.mb-4.position-relative
+
+fuskator.com###overlay,#entrance_terms
+
+pornone.com###embed-modal
+
+www.porntrex.com,www.whoreshub.com###overlay
+
+noodlemagazine.com##div.item:has-text(/pierced queen of spade|The Official Egypt|Hijab|Indian|TrannyLover|Trans|lorel|Izzy wilde|zilabuck|Pregnant|Arab|Femboy|Bambifyme|Blackmagicmodel|Natalie mars|shemale|tranny|sissy|gay/i)
+
+
+! ====================
+! ytm / yt
+! ====================
+
+music.youtube.com##ytmusic-carousel-shelf-renderer.style-scope.ytmusic-section-list-renderer.fullbleed:nth-of-type(21) > .ytmusic-shelf.style-scope.ytmusic-carousel-shelf-renderer
+
+! ====================
+! Microsoft / Outlook / Onedrive
+! ====================
+outlook.live.com, onedrive.live.com##.LBktY > .GssDD > .z0duZ
+outlook.live.com, onedrive.live.com##.ms-MessageBar
+outlook.live.com##.fui-MessageBar
+outlook.live.com##.kk1xx.lHRXq.iIsOF
+outlook.live.com##.z0duZ.YCnM1
+outlook.live.com##.GssDD.Gd_12
+outlook.live.com##.LBktY > .GssDD
+
+! ====================
+! Otros
+! ====================
+x.com##div.css-175oi2r.r-kemksi.r-1kqtdi0.r-1867qdf.r-1phboty.r-rs99b7.r-1ifxtd0.r-1udh08x:nth-of-type(4)
+dlpsgame.com##[src*="dlpsgame.com/wp-content/uploads/2015/06/media-51973.jpg"]
+www.google.com##.XPuBac
+docs.google.com##.javascriptMaterialdesignGm3WizBannerBannerContent
+web.whatsapp.com##.x1rjt51p.x16w0wmm.x1g83kfv.x3qq2k7.x2x8art.x1qor8vf.xl7twdi.xyo0t3i.xvg22vi.xb0esv5.x98l61r.xviac27.x1ua1l7f.xlese2p.x1j3ira4.xrdqr27.x9f619.xg7h5cd.x78zum5.xdt5ytf.x6s0dn4
+music.youtube.com##ytmusic-carousel-shelf-renderer.style-scope.ytmusic-section-list-renderer.fullbleed:nth-of-type(21)
+cl.pinterest.com##.ADXRXN.Fm_EPH.NYgy1O.aHn_t7.bnBtRO.mJ2PyB.n62I2n
+www.instagram.com##.x15mokao.x1ga7v0g.x16uus16.xbiv7yw.x3j1f2j.xqb9ast.x1htk8sl.x19kjcj4.x1bcv9lm.x14v7lna.xtuz4j8
+
+www.google.com##.jnyxRd.Y5Ip8c
+web.whatsapp.com##.x1rjt51p.x1280gxy.x1g83kfv.x3qq2k7.x2x8art.x1qor8vf.xl7twdi.xyo0t3i.xvg22vi.xb0esv5.x98l61r.xviac27.x1ua1l7f.xlese2p.x1j3ira4.xrdqr27.x9f619.xg7h5cd.x78zum5.xdt5ytf.x6s0dn4
+
+joyreactor.com##[src*="https\:\/\/reactor\.cc\/images\/menubars\/AI3\.jpg"]
+joyreactor.com##[src*="https\:\/\/reactor\.cc\/images\/menubars\/sweet-ai-girls\.png"]
+
+
+www.instagram.com##.x1uvtmcs.x4k7w5x.x1h91t0o.x1beo9mf.xaigb6o.x12ejxvf.x3igimt.xarpa2k.xedcshv.x1lytzrv.x1t2pt76.x7ja8zs.x1n2onr6.x1qrby5j.x1jfb8zj > div.x1qjc9v5.x9f619.x78zum5.xdt5ytf.x1iyjqo2.xl56j7k:nth-of-type(1)
+www.instagram.com##.x1uvtmcs.x4k7w5x.x1h91t0o.x1beo9mf.xaigb6o.x12ejxvf.x3igimt.xarpa2k.xedcshv.x1lytzrv.x1t2pt76.x7ja8zs.x1n2onr6.x1qrby5j.x1jfb8zj
+www.instagram.com##div.x1n2onr6.xzkaem6:nth-of-type(5) > div:nth-of-type(2) > .x1n2onr6.xzkaem6 > div.x9f619.x1n2onr6.x1ja2u2z:nth-of-type(1) > .x78zum5.xdt5ytf.xg6iff7.xippug5.x1n2onr6 > .x1ey2m1c.xtijo5x.x1o0tod.xixxii4.x13vifvy.x1h0vfkc
+vidara.so##.relative.mb-5.rounded-xl.p-7.text-center
+
+
+! ====================
+! basura de utm_source 
+! ====================
+
+*$removeparam=/^utm_/
+*$removeparam=fbclid
+*$removeparam=si
+
+
+!no traduce reddit
+reddit.com*$removeparam=tl
